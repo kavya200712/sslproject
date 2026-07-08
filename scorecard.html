@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Scorecard</title>
+    <link rel="stylesheet" href="scorecard.css">
+</head>
+
+<body id="scorecard">
+    <div class="scorecard" id="screcard">
+        <h1>Full Match Scorecard</h1>
+        <a href="live.html"><button>Back to live</button></a>
+           <div id="match-summary">
+                <h2 id="team1-summary"></h2>
+                <h2 id="team2-summary"></h2>
+            </div>
+        <h2>First Innings</h2>
+        <h3>Team 1 Batters</h3>
+        <table id="team1-batters" border="1">
+            <thead>
+                <tr>
+                    <th>Batter</th>
+                    <th>Runs</th>
+                    <th>Balls</th>
+                    <th>Status</th>
+                    <th>SR</th>
+                </tr>
+            </thead>
+            <tbody id="batting-table-body-innings-1"></tbody>
+        </table>
+
+        <h3>Team 2 Bowlers</h3>
+        <table id="team2-bowlers" border="1">
+            <thead>
+                <tr>
+                    <th>Bowler</th>
+                    <th>Wickets</th>
+                    <th>Runs</th>
+                    <th>Overs</th>
+                    <th>Maidens</th>
+                    <th>Economy</th>
+                </tr>
+            </thead>
+            <tbody id="bowling-table-body-innings-1"></tbody>
+        </table>
+
+        <h2>Second Innings</h2>
+        <h3>Team 2 Batters</h3>
+        <table id="team2-batters" border="1">
+            <thead>
+                <tr>
+                    <th>Batter</th>
+                    <th>Runs</th>
+                    <th>Balls</th>
+                    <th>Status</th>
+                    <th>SR</th>
+                </tr>
+            </thead>
+            <tbody id="batting-table-body-innings-2"></tbody>
+        </table>
+
+        <h3>Team 1 Bowlers</h3>
+        <table id="team2-bowlers" border="1">
+            <thead>
+                <tr>
+                    <th>Bowler</th>
+                    <th>Wickets</th>
+                    <th>Runs</th>
+                    <th>Overs</th>
+                    <th>Maidens</th>
+                    <th>Economy</th>
+                </tr>
+            </thead>
+            <tbody id="bowling-table-body-innings-2"></tbody>
+        </table>
+        <a href="summary.html"><button>Summary</button></a>
+        <script src="score.js"></script>
+    </div>
+</body>
+
+</html>

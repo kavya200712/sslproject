@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>matchDetails.teamname1</title>
+    <link rel="stylesheet" href="live.css">
+</head>
+<body id="live">
+    <h1>Live Cricket Score</h1>
+    <div class="score-display" id="score-display">
+    <h2>Batter section</h2>
+    <table id="Batter Table" border="1">
+        <thead>
+            <tr>
+                <th>Batter</th>
+                <th>Runs</th>
+                <th>Balls</th>
+                <th>4s</th>
+                <th>6s</th>
+                <th>Striker Rate</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr id="striker row">
+                <td id="S-name">--</td>
+                <td id="S-runs">0</td>
+                <td id="S-balls">0</td>
+                <td id="S-fours">0</td>
+                <td id="S-six">0</td>
+                <td id="S-sr">0.00</td>
+            </tr>
+            <tr id="non-striker row">
+                <td id="NS-name">--</td>
+                <td id="NS-runs">0</td>
+                <td id="NS-balls">0</td>
+                <td id="NS-fours">0</td>
+                <td id="NS-six">0</td>
+                <td id="NS-sr">0.00</td>
+            </tr>
+        </tbody>
+    </table>
+    <h2>Bowling Section</h2>
+    <table id="bowler table" border="1">
+        <thead>
+            <tr>
+                <th>Bowler Name</th>
+                <th>Overs</th>
+                <th>Maidens</th>
+                <th>Runs Conceded</th>
+                <th>Wickets</th>
+                <th> Economy Rate</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td id="B-name">--</td>
+                <td id="B-overs">0.0</td>
+                <td id="B-Maidens">0</td>
+                <td id="B-runs">0</td>
+                <td id="B-wickets">0</td>
+                <td id="B-economy">0</td>
+            </tr>
+        </tbody>
+    </table>
+    <div id="display">
+    </div>
+    <h2>Scoring Controls</h2>
+    <div id="score-buttons">
+        <button  id = "run0">0</button>
+        <button  id = "run1">1</button>
+        <button  id = "run2">2</button>
+        <button  id = "run3">3</button>
+        <button  id = "run4">4</button>
+        <button  id = "run6">6</button>
+        <button  id = "wicket">Wicket</button>
+        <button id = "wide">Wide</button>
+        <button id = "noball" >Noball</button>
+        <button id = "byes" >Byes</button>
+        <button id="leg-byes">LegByes</button>
+    </div>
+    <br></br>
+    <a href="scorecard.html"><button>Scorecard Page</button></a>
+    <script src="score.js"></script>
+    </div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<html>
+<head>
+    <title>Howzatt! Cricket Scorekeeper</title>
+    <link rel="stylesheet" href="setup.css">
+</head> 
+<body id="setup">
+    <div class="container">
+    <form id="form">
+    <h2>Match Setup</h2>
+    <label for="team1">Team1 Name:</label>
+    <input type="text" id="team1" placeholder="Enter Team1 name">
+    <br></br>
+    <label for="team2">Team2 Name:</label>
+    <input type="text" id="team2" placeholder="Enter Team2 name">
+    <br></br>
+    <label for="teams">Who won the Toss?</label>
+    <select id="Tosswinner" placeholder="select Team">
+        <option value="Team1">Team1</option>
+        <option value="Team2">Team2</option>
+    </select>
+    <br></br>
+    <label for="teams">Toss Decision:</label>
+    <select id="Tossdecision">
+        <option value="bat">Bat</option>
+        <option value="bowl">Bowl</option>
+    </select>
+    <br></br>
+    <button id="start">Start Match</button>
+    </form>
+    </div>
+    <script src="score.js"></script>
+</body>  
+</html>
